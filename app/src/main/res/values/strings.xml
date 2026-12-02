@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Zentora Drop</string>
+    <string name="brand_developer">Zentora CLC</string>
+    <string name="brand_tagline">Zero-cloud offline file transfer</string>
+
+    <!-- Navigation -->
+    <string name="nav_send">Send</string>
+    <string name="nav_receive">Receive</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Send Screen -->
+    <string name="send_title">Send Files</string>
+    <string name="send_select_files">Select Files</string>
+    <string name="send_add_more_files">Add Files</string>
+    <string name="send_clear_queue">Clear Queue</string>
+    <string name="send_empty_queue_title">No files staged yet</string>
+    <string name="send_empty_queue_body">Pick one or more files using Android Storage Access Framework. Files stream directly over local Wi-Fi without cloud uploads.</string>
+    <string name="send_discover_peers">Scan Wi-Fi Direct</string>
+    <string name="send_stop_discovery">Stop Scan</string>
+    <string name="send_scan_qr">Scan Receiver QR</string>
+    <string name="send_direct_connect">Connect &amp; Send</string>
+    <string name="send_manual_pairing">Manual Pairing</string>
+    <string name="send_cancel_transfer">Cancel Transfer</string>
+    <string name="send_resume_hint">Partial transfers resume automatically using SHA-256 validated chunk offsets.</string>
+
+    <!-- Receive Screen -->
+    <string name="receive_title">Receive Files</string>
+    <string name="receive_start_server">Start Receiving</string>
+    <string name="receive_stop_server">Stop Receiving</string>
+    <string name="receive_start_hotspot">Start Local Hotspot Fallback</string>
+    <string name="receive_stop_hotspot">Stop Local Hotspot</string>
+    <string name="receive_approval_title">Incoming Transfer Request</string>
+    <string name="receive_accept">Accept Transfer</string>
+    <string name="receive_decline">Decline</string>
+    <string name="receive_qr_caption">Scan on the sending device to pair and transfer directly over TCP.</string>
+    <string name="receive_waiting_status">Listening for verified incoming TCP connections</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Transfer History</string>
+    <string name="history_empty_title">No transfers recorded</string>
+    <string name="history_empty_body">Completed, resumed, cancelled, and failed transfers are stored locally in JSON without a database.</string>
+    <string name="history_clear_all">Clear History</string>
+    <string name="history_open_file">Open</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Device Settings</string>
+    <string name="settings_device_name">Device Display Name</string>
+    <string name="settings_transfer_port">TCP Transfer Port</string>
+    <string name="settings_theme_mode">Appearance Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_storage_folder">Receive Folder</string>
+    <string name="settings_pick_folder">Choose SAF Folder</string>
+    <string name="settings_reset_folder">Use App Downloads</string>
+    <string name="settings_verify_sha256">Enforce SHA-256 Verification</string>
+    <string name="settings_auto_resume">Enable Validated Resume</string>
+    <string name="settings_permissions_section">Hardware &amp; Network Permissions</string>
+    <string name="settings_grant_permissions">Grant Required Permissions</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">File Transfers</string>
+    <string name="notification_channel_desc">Active offline file transfer progress and status</string>
+    <string name="notification_transfer_sending">Sending files via Zentora Drop</string>
+    <string name="notification_transfer_receiving">Receiving files via Zentora Drop</string>
+    <string name="notification_cancel_action">Cancel</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Zentora Drop",
+  "description": "Offline peer-to-peer file transfer app by Zentora CLC using Wi-Fi Direct, local hotspot fallback, QR pairing, resumable TCP streaming, and SHA-256 verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
